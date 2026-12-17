@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FunctionLab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>FunctionLab: Mission Control</h1>
+    <main>
+        <label for="crew">Crew name</label>
+        <input id="crew" value="Nova">
+        <label for="distance">Distance units</label>
+        <input id="distance" type="number" value="120">
+        <label for="rate">Fuel per distance unit</label>
+        <input id="rate" type="number" value="2">
+        <label for="available">Available fuel</label>
+        <input id="available" type="number" value="300">
+        <button id="plan" type="button">Plan Mission</button>
+        <p id="report" aria-live="polite">Awaiting mission...</p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

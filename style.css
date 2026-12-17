@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-seif; padding: 20px;
+background: #172b40; color: white; }
+main { max-width: 520px; margin: auto; padding: 20px;
+background: #25435c; border-radius: 12px; }
+label { display: block; margin-top: 12px; }
+input, button { background: #b8e7f0; border: 0; cursor: pointer; }
+#report { line-height: 1.6; overflow-wrap: anywhere; }
